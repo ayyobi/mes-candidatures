@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import Choix from '../components/documents/Choix.astro';
+import Editeur from '../components/documents/Editeur.astro';
+import Apercu from '../components/documents/Apercu.astro';
+import '../styles/page-a4.css';
+import '../styles/documents.css';
+import '../styles/impression.css';
+---
+<Base titre="CV et lettre" page="documents">
+  <Choix />
+  <div class="duo">
+    <Editeur />
+    <Apercu />
+  </div>
+</Base>
+<script>
+  import '../scripts/documents.js';
+</script>

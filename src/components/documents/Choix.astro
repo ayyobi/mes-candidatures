@@ -1,0 +1,22 @@
+<div class="outils">
+  <label>Pour quelle candidature ?<select id="cible"></select></label>
+  <button type="button" id="reset">Repartir du modèle</button>
+  <a class="bouton" id="voir-historique" href="/historique/">Historique</a>
+  <button type="button" id="envoyee">Marquer comme envoyée</button>
+</div>
+
+<div id="ancienne" class="ancienne" hidden>
+  <p id="quelle-version"></p>
+  <div class="outils">
+    <button type="button" class="plein" id="remettre">Remettre cette version</button>
+    <a class="bouton" id="actuelle" href="/documents/">Revenir à la version actuelle</a>
+  </div>
+</div>
+
+<p class="aide" id="explication"></p>
+<div class="onglets" role="group" aria-label="Document">
+  <button type="button" data-onglet="recherche">Recherche</button>
+  <button type="button" data-onglet="cv">CV</button>
+  <button type="button" data-onglet="lettre">Lettre</button>
+  <button type="button" data-onglet="mail">Mail</button>
+</div>

@@ -1,0 +1,24 @@
+---
+import { CONTRATS, STATUTS, TYPES } from '../../data/reglages.js';
+---
+<div class="onglets" role="group" aria-label="Type de candidature">
+  {['', ...TYPES].map((t) => <button type="button" data-type={t}>{t ? t + 's' : 'Toutes'}</button>)}
+</div>
+<p class="aide" id="aide-type"></p>
+
+<div class="outils">
+  <label>Rechercher<input id="recherche" type="search" /></label>
+  <label>Statut
+    <select id="filtre-statut"><option value="">Tous</option>{STATUTS.map((s) => <option>{s}</option>)}</select>
+  </label>
+  <label>Contrat
+    <select id="filtre-contrat"><option value="">Tous</option>{CONTRATS.map((c) => <option>{c}</option>)}</select>
+  </label>
+  <button type="button" class="plein" id="ajouter">Ajouter</button>
+</div>
+<div class="outils">
+  <button type="button" id="sauvegarder">Sauvegarder</button>
+  <button type="button" id="restaurer">Restaurer</button>
+  <button type="button" id="csv">Exporter en CSV</button>
+  <input id="fichier" type="file" accept=".json,application/json" aria-label="Fichier de sauvegarde" hidden />
+</div>

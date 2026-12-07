@@ -1,0 +1,22 @@
+---
+import { CHAMPS } from '../../data/reglages.js';
+---
+<dialog id="fenetre" aria-labelledby="titre-fenetre">
+  <form id="formulaire">
+    <h2 id="titre-fenetre">Candidature</h2>
+    <div class="grille">
+      {CHAMPS.map((c) => (
+        <label class={c.genre === 'long' ? 'large' : undefined}>
+          {c.texte}{c.requis && ' (obligatoire)'}
+          {c.genre === 'choix' ? <select name={c.nom}>{c.choix.map((x) => <option>{x}</option>)}</select>
+            : c.genre === 'long' ? <textarea name={c.nom}></textarea>
+            : <input name={c.nom} type={c.genre} required={c.requis} />}
+        </label>
+      ))}
+    </div>
+    <div class="outils">
+      <button class="plein">Enregistrer</button>
+      <button type="button" id="annuler">Annuler</button>
+    </div>
+  </form>
+</dialog>

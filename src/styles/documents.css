@@ -1,0 +1,28 @@
+/* Page CV et lettre : éditeur à gauche, aperçu à droite */
+main.documents { max-width: 1400px; }
+.duo { display: grid; grid-template-columns: minmax(320px, 1fr) minmax(0, 796px); gap: 32px; align-items: start; }
+.duo.seul { grid-template-columns: minmax(0, 796px); }
+.apercu { position: sticky; top: 12px; min-width: 0; }
+.cadre { overflow: hidden; border: 1px solid var(--ligne); }
+
+.bloc { border-top: 1px solid var(--ligne); padding: 16px 0; }
+.bloc h2 { margin: 0 0 10px; font-size: 17px; }
+.champs { display: grid; gap: 10px; }
+.item { display: grid; gap: 8px; margin: 0 0 18px; padding-left: 14px; border-left: 2px solid var(--encre); }
+.item.eteint { border-color: var(--ligne); }
+.item .outils { margin: 0; }
+.item button { padding: 6px 14px; }
+.coche { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 15px; }
+.coche input { flex: none; width: 20px; height: 20px; min-height: 20px; accent-color: var(--encre); }
+#form-lettre label:last-child textarea, #form-mail textarea { min-height: 380px; }
+
+.alerte { margin: 0 0 12px; padding: 10px 14px; border: 1px solid var(--alerte); border-radius: 8px; color: var(--alerte); }
+.ancienne { margin-bottom: 16px; padding: 14px 18px; border-radius: 12px; background: var(--beige); }
+.ancienne p { margin: 0 0 10px; font-weight: 600; }
+.ancienne .outils { margin: 0; }
+.mail { padding: 24px; background: #fff; white-space: pre-line; overflow-wrap: anywhere; }
+
+@media (max-width: 1000px) {
+  .duo { grid-template-columns: minmax(0, 1fr); }
+  .apercu { position: static; }
+}

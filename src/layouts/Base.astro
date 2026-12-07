@@ -1,0 +1,40 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/lora';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/500.css';
+import '../styles/base.css';
+
+const { titre, page } = Astro.props;
+const liens = [
+  { page: 'suivi', url: '/', texte: 'Suivi' },
+  { page: 'documents', url: '/documents/', texte: 'CV et lettre' },
+  { page: 'historique', url: '/historique/', texte: 'Historique' },
+];
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{titre}</title>
+  </head>
+  <body>
+    <header class="barre">
+      <span>nargis.ayyobi / candidatures</span>
+      <nav aria-label="Pages">
+        {liens.map((l) => <a class="bouton" href={l.url} aria-current={l.page === page ? 'page' : undefined}>{l.texte}</a>)}
+      </nav>
+    </header>
+    <p id="panne" class="panne" role="alert" hidden>
+      Enregistrement impossible : la mémoire du navigateur est pleine, bloquée ou illisible. Va dans Suivi pour sauvegarder ou restaurer tes données.
+    </p>
+    <main class={page}>
+      <h1>{titre}</h1>
+      <slot />
+      <noscript>Active JavaScript pour utiliser ce site.</noscript>
+    </main>
+  </body>
+</html>

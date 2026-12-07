@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import Filtres from '../components/suivi/Filtres.astro';
+import FormulaireCandidature from '../components/suivi/FormulaireCandidature.astro';
+---
+<Base titre="Suivi de mes candidatures" page="suivi">
+  <dl class="stats" id="stats"></dl>
+  <Filtres />
+  <p id="message" role="status"></p>
+  <ul class="liste" id="liste"></ul>
+  <p class="aide pied">Les données restent dans ce navigateur. Pense à les sauvegarder chaque semaine.</p>
+  <FormulaireCandidature />
+</Base>
+<script>
+  import '../scripts/suivi.js';
+</script>

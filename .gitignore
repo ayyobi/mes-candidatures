@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.netlify/
+.env
+.DS_Store
+
+# Données personnelles : ne jamais les publier
+mes-donnees-privees.json
+candidatures*.json
+candidatures*.csv

@@ -1,0 +1,8 @@
+/* PDF : on imprime seulement la feuille A4 */
+@page { size: A4; margin: 0; }
+@media print {
+  html, body { margin: 0; background: #f7f4ee; }
+  body > *:not(main), main.documents > *:not(.duo), .editeur, .apercu > *:not(.cadre) { display: none !important; }
+  main.documents, .duo, .apercu, .cadre { display: block !important; position: static !important; max-width: none !important; height: auto !important; margin: 0 !important; padding: 0 !important; border: 0 !important; overflow: visible !important; }
+  .page { transform: none !important; }
+}

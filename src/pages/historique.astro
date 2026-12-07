@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base titre="Historique" page="historique">
+  <div class="outils">
+    <label>Candidature<select id="choix"></select></label>
+  </div>
+  <form id="form-note" class="outils" hidden>
+    <label class="etire">Ajouter une note (appel, réponse, entretien)<input id="note" required /></label>
+    <button class="plein">Ajouter la note</button>
+  </form>
+  <p id="vide" hidden>Rien pour l’instant. Tes actions apparaîtront ici.</p>
+  <ul class="liste" id="lignes"></ul>
+</Base>
+<script>
+  import '../scripts/historique.js';
+</script>

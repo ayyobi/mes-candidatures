@@ -1,0 +1,40 @@
+/* Feuille A4 du CV, de la lettre et de la fiche de recherche (794 × 1122 px) */
+.page { position: relative; width: 794px; height: 1122px; overflow: hidden; background: #f7f4ee; color: #111; font: 400 12.8px/1.42 var(--texte); transform-origin: 0 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page * { margin: 0; }
+.page a { text-decoration: none; }
+.page p, .page h2, .page h3 { overflow-wrap: anywhere; }
+
+.page .entete { display: flex; justify-content: space-between; align-items: center; min-height: 190px; padding: 38px 64px 0; }
+.page h1 { font: 700 52px/1.02 var(--texte); letter-spacing: -1.6px; }
+.page h1 b { display: block; font-weight: 700; }
+.page .i { position: relative; display: inline-block; }
+.page .i::after { content: ''; position: absolute; left: 50%; top: -.045em; width: .235em; height: .3em; margin-left: -.1em; border-radius: 50%; background: #111; transform: rotate(-28deg); }
+.page .metier { margin-top: 11px; font-size: 17px; }
+.page .pastille { display: inline-block; margin-top: 11px; padding: 6px 17px; border-radius: 26px; background: #111; color: #f7f4ee; font-weight: 600; }
+.page .second { margin-top: 6px; font-size: 11.7px; }
+.page img { width: 132px; height: 155px; object-fit: cover; object-position: 50% 20%; border-radius: 48% 52% 46% 54% / 52% 47% 53% 48%; }
+.page .contacts { display: flex; flex-wrap: wrap; gap: 0 26px; margin-top: 17px; padding: 11px 64px; background: #262626; color: #f7f4ee; font: 400 11.3px/1.5 var(--code); }
+
+.page .corps { padding: 4px 64px 0; }
+.page h2 { margin: 17px 0 7px; font: 700 19.3px/1.2 var(--titre); }
+.page h3 { font: 600 13.9px/1.35 var(--texte); }
+.page .element { margin-bottom: 8px; }
+.page .ligne-titre { display: flex; justify-content: space-between; align-items: baseline; gap: 18px; }
+.page .info, .page .technos { color: #55534e; font: 400 11.2px/1.45 var(--code); }
+.page .info { white-space: nowrap; }
+.page .competence { margin-bottom: 4px; }
+.page .competence b { font-weight: 600; }
+.page .frise { margin-left: 5px; padding-left: 19px; border-left: 1.6px solid #111; }
+.page .frise .element { position: relative; }
+.page .frise .element::before { content: ''; position: absolute; left: -24.5px; top: 4px; width: 9.5px; height: 11.5px; border-radius: 50%; background: #111; transform: rotate(-20deg); }
+.page svg { position: absolute; right: 64px; bottom: 26px; width: 46px; }
+
+.page.lettre { font-size: 14.2px; line-height: 1.5; }
+.page.lettre .entete { min-height: 0; padding-top: 42px; }
+.page.lettre h1 { font-size: 38px; letter-spacing: -1px; }
+.page.lettre .corps { padding-top: 26px; }
+.page.lettre .corps p { margin-bottom: 12px; white-space: pre-line; }
+.page.lettre .corps h2 { margin-top: 0; }
+.page.lettre .corps h3 { margin-top: 14px; }
+.page.lettre .destinataire { text-align: right; }
+.page.lettre .corps .objet { margin: 20px 0; font-weight: 600; }
